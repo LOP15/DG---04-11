@@ -164,8 +164,6 @@ Informações do ambiente (SO, navegador, versão)
 
 Licença
 Este projeto está licenciado sob a Licença MIT - veja o arquivo LICENSE para detalhes completos.
-Autor
-Lucas Henrique
 
 Status do Projeto
 Em desenvolvimento ativo - Versão atual: 1.2.0
